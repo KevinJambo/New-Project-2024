@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///C:/Users/ctgre/Downloads/VoV_Artist_Onboarding_Workflow.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>VoV Artist Onboarding Workflow</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #F8FAFC; margin: 0; padding: 24px; color: #1E293B; }
+  .page { max-width: 860px; margin: 0 auto; background: #fff; border-radius: 12px; border: 1px solid #E2E8F0; padding: 32px; }
+  h1 { font-size: 22px; font-weight: 700; color: #1B2A4A; margin: 0 0 4px; }
+  .subtitle { font-size: 13px; color: #64748B; margin-bottom: 28px; }
+  .stage { display: grid; grid-template-columns: 56px 1fr; gap: 0; }
+  .spine { display: flex; flex-direction: column; align-items: center; }
+  .circle { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: #fff; flex-shrink: 0; z-index: 1; }
+  .vline { width: 2px; flex: 1; min-height: 20px; background: #E2E8F0; }
+  .body { padding: 0 0 24px 12px; }
+  .stage-hdr { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; min-height: 44px; }
+  .stage-title { font-size: 15px; font-weight: 600; color: #1B2A4A; }
+  .badge { font-size: 11px; padding: 2px 10px; border-radius: 20px; font-weight: 600; white-space: nowrap; }
+  .card { border-radius: 10px; border: 1px solid #E2E8F0; padding: 14px 16px; background: #fff; }
+  .trig { font-size: 12px; color: #64748B; margin-bottom: 8px; }
+  .trig b { color: #1E293B; }
+  ul.acts { list-style: none; padding: 0; margin: 0 0 6px; }
+  ul.acts li { font-size: 13px; color: #374151; padding: 3px 0; display: flex; gap: 8px; }
+  ul.acts li::before { content: '→'; color: #0D7B8A; font-weight: 700; flex-shrink: 0; }
+  .fields { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .field { font-size: 11px; padding: 2px 8px; border-radius: 6px; background: #F1F5F9; color: #374151; border: 1px solid #E2E8F0; }
+  .field.req { background: #E6F5F7; color: #0F6E56; border-color: #5DCAA5; }
+  .callout { border-radius: 8px; padding: 10px 14px; margin-top: 10px; border-left: 4px solid; }
+  .callout-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; }
+  .callout-text { font-size: 12px; }
+  .callout.green { background: #D1FAE5; border-color: #34D399; }
+  .callout.green .callout-label { color: #065F46; }
+  .callout.green .callout-text { color: #166534; }
+  .callout.amber { background: #FEF3C7; border-color: #FCD34D; }
+  .callout.amber .callout-label { color: #92400E; }
+  .callout.amber .callout-text { color: #92400E; }
+  .callout.teal { background: #E6F5F7; border-color: #0D7B8A; }
+  .callout.teal .callout-label { color: #0F6E56; }
+  .callout.teal .callout-text { color: #0F6E56; }
+  .summary { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 28px; padding-top: 20px; border-top: 1px solid #E2E8F0; }
+  .sum-card { background: #F8FAFC; border-radius: 8px; padding: 12px; text-align: center; }
+  .sum-n { font-size: 26px; font-weight: 700; }
+  .sum-l { font-size: 11px; color: #64748B; margin-top: 2px; }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 11px; color: #64748B; margin-bottom: 24px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Artist Onboarding Workflow</h1>
+  <div class="subtitle">Voices of Vets &nbsp;·&nbsp; From first inquiry to Eligible to Book &nbsp;·&nbsp; Owner: Kassie Sandacz &nbsp;·&nbsp; Approved by: Christian Gregory (COO)</div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#1B2A4A"></div> Kassie (manual)</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#0369A1"></div> Airtable Automation</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#5B21B6"></div> Zapier Bridge</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#15803D"></div> Outcome</div>
+  </div>
+
+  <!-- STEP 1 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#1B2A4A">1</div><div class="vline"></div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Inquiry arrives at info@voicesofvets.com</span>
+        <span class="badge" style="background:#E6F5F7;color:#0F6E56">Kassie</span>
+        <span class="badge" style="background:#F1F5F9;color:#374151">Manual</span>
+      </div>
+      <div class="card">
+        <div class="trig"><b>Trigger:</b> Artist emails expressing interest in performing with VoV</div>
+        <ul class="acts">
+          <li>Read and evaluate: does this artist fit VoV's mission and performance style?</li>
+          <li>YES → proceed to Step 2 immediately</li>
+          <li>NO → send polite decline. No Airtable record needed.</li>
+        </ul>
+        <div class="fields">
+          <span style="font-size:11px;color:#64748B;align-self:center">Collect:</span>
+          <span class="field req">Name</span><span class="field req">Instrument</span><span class="field req">Phone</span><span class="field req">Email</span><span class="field req">ZIP</span><span class="field">Bio / video link</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#0D7B8A">2</div><div class="vline"></div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Create Artist record in Airtable</span>
+        <span class="badge" style="background:#E6F5F7;color:#0F6E56">Kassie</span>
+        <span class="badge" style="background:#F1F5F9;color:#374151">Manual</span>
+      </div>
+      <div class="card">
+        <div class="trig"><b>Where:</b> Voices of Vets Gig Scheduler → Artists table</div>
+        <ul class="acts">
+          <li>Fill in all required fields — <b>email is critical</b> (AT-1 cannot fire without it)</li>
+          <li>Set Status field → <b>"Pending/New"</b></li>
+        </ul>
+        <div class="fields">
+          <span style="font-size:11px;color:#64748B;align-self:center">Required:</span>
+          <span class="field req">Artist Name</span><span class="field req">Email Address</span><span class="field req">Phone Number</span><span class="field req">Primary Instrument</span><span class="field req">ZIP Code</span><span class="field req">Status = Pending/New</span>
+        </div>
+        <div class="callout teal">
+          <div class="callout-label">⚡ Triggers AT-1 automatically on save</div>
+          <div class="callout-text">Welcome email + DigiSigner link sent immediately. Kassie does not send this manually.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#0369A1">3</div><div class="vline"></div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Welcome email + DigiSigner agreement sent</span>
+        <span class="badge" style="background:#DBEAFE;color:#1E40AF">AT-1 — Automatic</span>
+      </div>
+      <div class="card">
+        <div class="trig"><b>Trigger:</b> New Artist record created in Airtable</div>
+        <ul class="acts">
+          <li>Welcome email sent with VoV overview and performance expectations</li>
+          <li>DigiSigner link for NDA + performer agreement included</li>
+          <li>Airtable "Docs Sent" automatically checked TRUE</li>
+          <li>Artist reviews and completes the agreement at their own pace</li>
+        </ul>
+        <div class="callout amber">
+          <div class="callout-label">W-9 is separate</div>
+          <div class="callout-text">DigiSigner packet = NDA + performer agreement only. Karen collects W-9 separately after signing. No W-9 data ever enters Airtable.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#5B21B6">4</div><div class="vline"></div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Artist signs → DigiSigner webhook updates Airtable</span>
+        <span class="badge" style="background:#EDE9FE;color:#4C1D95">AT-2 — Zapier Bridge</span>
+      </div>
+      <div class="card">
+        <div class="trig"><b>Trigger:</b> Artist completes signing in DigiSigner</div>
+        <ul class="acts">
+          <li>DigiSigner fires webhook → Zapier catches it → calls Airtable API</li>
+          <li>Airtable "Signed Agreement" automatically checked TRUE</li>
+          <li>Kassie notified — she reviews the signed document via the DigiSigner link in Airtable</li>
+          <li>Karen separately sends W-9 request email to artist</li>
+        </ul>
+        <div class="callout amber">
+          <div class="callout-label">Kassie confirms the document</div>
+          <div class="callout-text">Before approving in Step 5, Kassie opens the DigiSigner link stored on the artist's record and visually confirms the agreement is complete and correct.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#B45309">5</div><div class="vline"></div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Kassie reviews and approves in Airtable</span>
+        <span class="badge" style="background:#FEF3C7;color:#92400E">Kassie</span>
+        <span class="badge" style="background:#FEF3C7;color:#92400E">Manual Gate</span>
+      </div>
+      <div class="card">
+        <div class="trig"><b>Gate:</b> All conditions must be TRUE before Kassie changes Status</div>
+        <div class="fields" style="margin-bottom:10px">
+          <span class="field req">Signed Agreement ✓</span>
+          <span class="field req">Docs Sent ✓</span>
+          <span class="field req">Email filled in</span>
+          <span class="field req">Phone filled in</span>
+          <span class="field req">W-9 on File ✓</span>
+          <span class="field req">Bio complete</span>
+        </div>
+        <ul class="acts">
+          <li>Open artist record → change <b>Status</b> from "Pending/New" → <b>"Available"</b></li>
+          <li>"Eligible to Book" formula field auto-calculates to TRUE</li>
+          <li>Artist now visible in Available Artists view — ready to be booked</li>
+        </ul>
+        <div class="callout green">
+          <div class="callout-label">✓ Eligible to Book = TRUE</div>
+          <div class="callout-text">Airtable formula auto-calculates once Status = Available and all required fields are present. No further manual action needed to unlock bookability.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 6 -->
+  <div class="stage">
+    <div class="spine"><div class="circle" style="background:#15803D">6</div></div>
+    <div class="body">
+      <div class="stage-hdr">
+        <span class="stage-title">Artist is Eligible to Book — AT-3 fires on gig assignment</span>
+        <span class="badge" style="background:#D1FAE5;color:#065F46">AT-3 — Automatic</span>
+      </div>
+      <div class="card" style="border-color:#6EE7B7">
+        <div class="trig"><b>Trigger:</b> Kassie links artist to a Gig record + Eligible to Book = TRUE</div>
+        <ul class="acts">
+          <li>Artist appears in "Available Artists" filtered view — bookable for any gig</li>
+          <li>Kassie assigns the artist to a gig by linking their records in Airtable</li>
+          <li>AT-3 auto-sends booking confirmation email: date, venue, time, pay rate</li>
+          <li>Artist is confirmed — onboarding complete</li>
+        </ul>
+        <div class="callout green">
+          <div class="callout-label">✓ Onboarding complete</div>
+          <div class="callout-text">Artist is fully onboarded, compliant, and in the active booking pool. All future booking confirmations are automated via AT-3.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    <div class="sum-card"><div class="sum-n" style="color:#1B2A4A">6</div><div class="sum-l">Total stages</div></div>
+    <div class="sum-card"><div class="sum-n" style="color:#0369A1">3</div><div class="sum-l">Auto steps (AT-1, 2, 3)</div></div>
+    <div class="sum-card"><div class="sum-n" style="color:#0D7B8A">2</div><div class="sum-l">Kassie manual actions</div></div>
+    <div class="sum-card"><div class="sum-n" style="color:#5B21B6">1</div><div class="sum-l">Zapier bridge used</div></div>
+    <div class="sum-card"><div class="sum-n" style="color:#15803D">0</div><div class="sum-l">Manual booking emails</div></div>
+  </div>
+</div>
+
+
+</body></html>
